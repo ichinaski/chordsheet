@@ -1,0 +1,75 @@
+Title: Northbound
+Artist: The Long Road Band
+
+[Intro]
+| 6/8 Em | C | G | D |
+| Em | C | D | D |
+
+[Verse 1]
+| Em | C | G | D |
+| Em | C | G | D |
+| Am | C | G | D |
+| Am | C | D | D |
+
+[Verse 2]
+| Em | C | G | D |
+| Em | C | G | D |
+| Am | C | G | D |
+| Am | C | D | D |
+
+[Chorus]
+| G | D | Em | C |
+| G | D | C | C |
+| G | D | Em | C |
+| Am | D | G | G |
+
+[Interlude]
+|: Em | C | G | D :| x2
+
+[Verse 3]
+| Em | C | G | D |
+| Em | C | G | D |
+| Am | C | G | D |
+| Am | C | D | D |
+
+[Chorus]
+| G | D | Em | C |
+| G | D | C | C |
+| G | D | Em | C |
+| Am | D | G | G |
+
+[Bridge]
+| C | D | Em | Em |
+| C | D | G | G |
+| C | D | Em | B7 |
+| Am | Am | D | D "build" |
+
+[Solo]
+|: Em | C | G | D |
+| Am | C | 1. D | D :|
+| 2. D | D |
+
+[Verse 4]
+| Em | C | G | D |
+| Em | C | G | D |
+| Am | C | G | D |
+| Am | C | D | D |
+
+[Chorus]
+| G | D | Em | C |
+| G | D | C | C |
+| G | D | Em | C |
+| Am | D | G | G |
+
+[Chorus]
+| G | D | Em | C |
+| G | D | C | C |
+| G | D | Em | C |
+| Am | D | G | G |
+
+[Outro]
+| Em | C | G | D |
+| Em | C | G | D |
+| Em | C | D | D |
+| Em | % | % | Em |.
+"Fade on the last chorus"
